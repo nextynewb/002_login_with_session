@@ -2,9 +2,12 @@
 $servername = "127.0.0.1";
 $username = "root";
 $password = "";
-$dbname = "example2_db";
+$dbname = "syafiqah_db";
+
 
 $conn = new mysqli($servername, $username, $password, $dbname);
+
+
 
 function registerUser($username, $email, $password) {
     global $conn;
@@ -26,7 +29,7 @@ function selectAllUsers() {
     return $result->fetch_all(MYSQLI_ASSOC);
 }
 
-print_r(loginUser('rahmanrom', 'abc1223'));
+print_r(loginUser('syaf', 'syaf1234'));
 
 
 ?>

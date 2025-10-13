@@ -1,5 +1,4 @@
 <?php
-
 require "conn.php";
 
 if($_POST){
@@ -7,12 +6,11 @@ if($_POST){
     $email = $_POST['email'];
     $password = $_POST['password'];
     registerUser($username, $email, $password);
-    header("Location: index.php");
-    exit;
+
 }
 ?>
 <html>
-    <form action="register.php" method="post">
+    <form method="POST">
         <input type="text" name="username" placeholder="Username">
         <input type="email" name="email" placeholder="Email">
         <input type="password" name="password" placeholder="Password">

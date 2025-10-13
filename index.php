@@ -17,6 +17,7 @@ $users = selectAllUsers();
         <tr>
             <th>Username</th>
             <th>Email</th>
+            <th>Action</th>
         </tr>
     </table>
     <?php
@@ -24,6 +25,8 @@ $users = selectAllUsers();
         echo "<tr>";
         echo "<td>" . $user['username'] . "</td>";
         echo "<td>" . $user['email'] . "</td>";
+        echo "<td><a href='delete.php?id=" . $user['id'] . "'>Delete</a></td>";
+        echo "<td><a href='edit.php?id=" . $user['id'] . "'>Edit</a></td>";
         echo "</tr>";
     }
     ?>
