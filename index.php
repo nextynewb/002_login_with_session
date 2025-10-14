@@ -19,7 +19,6 @@ $users = selectAllUsers();
             <th>Email</th>
             <th>Action</th>
         </tr>
-    </table>
     <?php
     foreach($users as $user){
         echo "<tr>";
@@ -30,4 +29,6 @@ $users = selectAllUsers();
         echo "</tr>";
     }
     ?>
+        </table>
+
 </html>
